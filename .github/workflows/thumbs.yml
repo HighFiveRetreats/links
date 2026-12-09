@@ -13,7 +13,7 @@ jobs:
       - uses: actions/checkout@v4
       - name: Download and resize cover photos
         run: |
-          mkdir -p img/homes
+          mkdir -p img/homes /tmp/hfr
           for pair in \
             signature-stay:e86ddc711a0349679d4f8cff879dee9d \
             highpoint-retreat:b8187f8a98e04cefb1763a3f63ca05f6 \
@@ -22,9 +22,16 @@ jobs:
             cloudline-retreat:e7ef090348d34474841e726508f15a40 \
             the-snapper:464dea16b3964569b8f3cc6e2f08d2d4; do
             name=${pair%%:*}; id=${pair##*:}
-            curl -fsSL "https://uc.orez.io/i/${id}-Large" -o /tmp/$name.jpg
-            convert /tmp/$name.jpg -resize 180x180^ -gravity center -extent 180x180 -strip -interlace Plane -quality 80 img/homes/$name.jpg
+            curl -fsSL "https://uc.orez.io/i/${id}-Large" -o /tmp/hfr/$name.jpg
           done
+          pip install -q pillow
+          python3 - <<'PY'
+          import glob, os
+          from PIL import Image, ImageOps
+          for f in glob.glob('/tmp/hfr/*.jpg'):
+              im = ImageOps.fit(Image.open(f).convert('RGB'), (180, 180), Image.LANCZOS)
+              im.save('img/homes/' + os.path.basename(f), quality=80, optimize=True, progressive=True)
+          PY
           ls -la img/homes
       - name: Commit
         run: |
