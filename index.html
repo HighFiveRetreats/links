@@ -54,9 +54,8 @@
   .txt b{font-family:Lora,Georgia,serif;font-weight:600;font-size:18px;color:var(--head);line-height:1.2}
   .txt .sub{font-size:12.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%;color:var(--muted);margin-top:2px}
   .badge{font-size:11px;font-weight:600;color:var(--accent);background:rgba(51,122,183,.09);border-radius:999px;padding:1px 9px;margin-bottom:5px}
-  .badges{display:flex;gap:5px;flex-wrap:wrap}
-  .badges .badge{margin-bottom:5px}
-  .badge.new{color:#fff;background:#d4148c}
+  .ph{position:relative;flex:none}
+  .ph .new{position:absolute;top:-6px;right:-6px;color:#fff;background:#d4148c;font-size:10.5px;font-weight:600;border-radius:999px;padding:1px 8px;box-shadow:0 3px 8px rgba(212,20,140,.35)}
   .go{flex:none;color:var(--accent);font-size:26px;line-height:1}
   @media (max-width:400px){.go{display:none}}
   .abnb{flex:none;display:flex;align-items:center;padding:0 10px;border-radius:16px;border:1px solid var(--line);background:#fff;font-size:12.5px;font-weight:600;color:var(--head);transition:border-color .2s,color .2s}
@@ -142,8 +141,8 @@
     </div>
     <div class="home">
       <a class="home-main" href="https://www.highfiveretreats.com/cloudline-retreat-orp5b7722cx?utm_source=bio&amp;utm_medium=social&amp;utm_campaign=links_page">
-        <img src="https://uc.orez.io/i/e7ef090348d34474841e726508f15a40-Large" alt="CloudLine Retreat" width="72" height="72" loading="lazy">
-        <div class="txt"><span class="badges"><span class="badge">Top 5% on Airbnb</span><span class="badge new">New</span></span><b>CloudLine Retreat</b><span class="sub">3 bedrooms · sleeps 11</span></div>
+        <span class="ph"><img src="https://uc.orez.io/i/e7ef090348d34474841e726508f15a40-Large" alt="CloudLine Retreat" width="72" height="72" loading="lazy"><span class="new">New</span></span>
+        <div class="txt"><span class="badge">Top 5% on Airbnb</span><b>CloudLine Retreat</b><span class="sub">3 bedrooms · sleeps 11</span></div>
         <span class="go" aria-hidden="true">›</span>
       </a>
       <a class="abnb" href="https://airbnb.com/h/cloudlineretreat" aria-label="CloudLine Retreat on Airbnb">Airbnb</a>
