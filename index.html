@@ -1,296 +1,189 @@
 <!DOCTYPE html>
-<!-- saved from url=(0047)file:///Users/meital/Downloads/index%20(1).html -->
-<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-
+<html lang="en">
+<head>
+<meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>HighFive Retreats — Links</title>
 <meta name="description" content="Book your stay at any of our HighFive Retreats properties — Smoky Mountain cabins in Gatlinburg, TN and beach living on 30A, FL. Book direct for the best rate.">
 <meta property="og:title" content="HighFive Retreats — Book Your Escape">
 <meta property="og:description" content="Smoky Mountain cabins &amp; 30A beach getaways. Book direct for the best rate.">
 <meta property="og:type" content="website">
-<link rel="preconnect" href="https://fonts.googleapis.com/">
-<link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
-<link href="./index_files/css2" rel="stylesheet">
+<meta property="og:image" content="https://links.highfiveretreats.com/img/logo.png">
+<meta name="theme-color" content="#FBF8F1">
+<link rel="icon" type="image/png" href="img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-  :root{
-    --navy:#13294B;
-    --navy-deep:#0D1D38;
-    --gold:#E9A23B;
-    --gold-soft:#F3C77E;
-    --cream:#FAF5EC;
-    --paper:#FFFDF8;
-    --ink:#1B2A44;
-    --teal:#2E7E8C; /* gulf water, 30A */
-  }
+  /* Matches www.highfiveretreats.com */
+  :root{--accent:#337ab7;--accent2:#286090;--head:#292727;--ink:#757575;--muted:#959595;--paper:#FBF8F1;--line:#e6e6e6;--dark:#292727}
   *{margin:0;padding:0;box-sizing:border-box}
-  html{-webkit-text-size-adjust:100%}
-  body{
-    font-family:"Archivo",system-ui,-apple-system,sans-serif;
-    background:var(--navy);
-    color:var(--ink);
-    min-height:100vh;
-  }
-  /* faint ridgeline texture on the page background */
-  .sky{
-    background:
-      linear-gradient(180deg, var(--navy-deep) 0%, var(--navy) 55%, #1A3560 100%);
-    padding:44px 16px 64px;
-    min-height:100vh;
-    display:flex;
-    justify-content:center;
-  }
-  .col{width:100%;max-width:460px}
+  html{-webkit-text-size-adjust:100%;background:var(--dark)}
+  body{font:16px/1.6 Poppins,system-ui,-apple-system,sans-serif;color:var(--ink);background:var(--paper);min-height:100vh}
+  a{color:inherit;text-decoration:none}
+  h1,h2{font-family:Lora,Georgia,serif;font-weight:600;line-height:1.15;color:var(--head)}
+  main{max-width:480px;margin:0 auto;padding:36px 18px 44px}
 
-  /* ---------- header ---------- */
-  header{text-align:center;color:var(--cream);margin-bottom:26px}
-  .mark{width:88px;height:88px;margin:0 auto 14px;display:block}
-  h1{
-    font-size:30px;
-    font-weight:800;
-    font-variation-settings:"wdth" 116;
-    letter-spacing:.01em;
-    color:#fff;
-  }
-  h1 .five{color:var(--gold)}
-  .tagline{
-    margin-top:8px;
-    font-size:15px;
-    line-height:1.5;
-    color:#C9D4E6;
-    font-weight:400;
-    padding:0 18px;
-  }
-  .socials{display:flex;justify-content:center;gap:14px;margin-top:18px}
-  .socials a{
-    width:44px;height:44px;border-radius:50%;
-    display:flex;align-items:center;justify-content:center;
-    background:rgba(255,255,255,.08);
-    border:1px solid rgba(255,255,255,.18);
-    transition:background .15s ease, transform .15s ease;
-  }
-  .socials a:hover{background:rgba(233,162,59,.25);transform:translateY(-2px)}
-  .socials svg{width:20px;height:20px;fill:var(--cream)}
+  /* header */
+  header{text-align:center}
+  .logo{width:210px;height:auto;margin:0 auto}
+  h1{font-size:27px;margin-top:20px}
+  .tag{font-size:15px;margin:8px auto 0;max-width:34ch}
+  .trust{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 14px;margin-top:12px;font-size:13.5px;font-weight:500;color:var(--head)}
+  .trust .star{color:var(--accent)}
+  .socials{display:flex;justify-content:center;gap:10px;margin-top:20px}
+  .socials a{width:44px;height:44px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:#fff;border:1px solid var(--line);transition:border-color .2s,transform .2s}
+  .socials a:hover{border-color:var(--accent);transform:translateY(-2px)}
+  .socials svg{width:19px;height:19px;fill:var(--head)}
+  .socials a:hover svg{fill:var(--accent)}
 
-  /* ---------- primary CTA ---------- */
-  .cta{
-    display:block;
-    text-align:center;
-    text-decoration:none;
-    background:linear-gradient(180deg,var(--gold-soft),var(--gold));
-    color:var(--navy-deep);
-    font-weight:800;
-    font-size:17px;
-    letter-spacing:.02em;
-    padding:17px 20px;
-    border-radius:14px;
-    box-shadow:0 6px 18px rgba(0,0,0,.35);
-    transition:transform .15s ease, box-shadow .15s ease;
-  }
-  .cta small{display:block;font-weight:500;font-size:12.5px;margin-top:3px;letter-spacing:.01em}
-  .cta:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(0,0,0,.4)}
+  /* primary CTA */
+  .cta{display:flex;flex-direction:column;align-items:center;margin-top:26px;background:var(--accent);color:#fff;border-radius:999px;padding:14px 22px;font-weight:600;font-size:17px;box-shadow:0 10px 24px rgba(51,122,183,.28);transition:background .2s,transform .2s}
+  .cta small{font-weight:400;font-size:12.5px;opacity:.92;margin-top:1px}
+  .cta:hover{background:var(--accent2);transform:translateY(-2px)}
 
-  /* ---------- sections ---------- */
-  .card{
-    background:var(--paper);
-    border-radius:18px;
-    margin-top:22px;
-    padding:0 16px 16px;
-    overflow:hidden;
-    box-shadow:0 8px 26px rgba(0,0,0,.28);
-  }
-  .divider{display:block;width:100%;height:auto;margin:0 -16px;width:calc(100% + 32px)}
-  .sec-label{
-    display:flex;align-items:baseline;justify-content:space-between;
-    padding:2px 4px 12px;
-  }
-  .sec-label h2{
-    font-size:13px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--navy);
-  }
-  .sec-label span{font-size:12px;color:#7A8699;font-weight:500}
+  /* sections */
+  section{margin-top:38px}
+  .eyebrow{color:var(--accent);font-weight:600;font-size:12.5px;letter-spacing:.12em;text-transform:uppercase}
+  h2{font-size:26px;margin:2px 0 14px}
+  .home{display:flex;gap:8px;margin-top:12px;align-items:stretch}
+  .home-main{flex:1;min-width:0;display:flex;align-items:center;gap:12px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:8px 10px 8px 8px;box-shadow:0 6px 22px rgba(0,0,0,.05);transition:transform .25s,box-shadow .25s}
+  .home-main:hover{transform:translateY(-2px);box-shadow:0 14px 36px rgba(0,0,0,.1)}
+  .home img{width:72px;height:72px;flex:none;border-radius:11px;object-fit:cover;background:#f6f6f6}
+  .txt{flex:1;display:flex;flex-direction:column;align-items:flex-start;min-width:0}
+  .txt b{font-family:Lora,Georgia,serif;font-weight:600;font-size:18px;color:var(--head);line-height:1.2}
+  .txt .sub{font-size:12.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%;color:var(--muted);margin-top:2px}
+  .badge{font-size:11px;font-weight:600;color:var(--accent);background:rgba(51,122,183,.09);border-radius:999px;padding:1px 9px;margin-bottom:5px}
+  .badge.new{color:#fff;background:#d4148c}
+  .go{flex:none;color:var(--accent);font-size:26px;line-height:1}
+  @media (max-width:400px){.go{display:none}}
+  .abnb{flex:none;display:flex;align-items:center;padding:0 10px;border-radius:16px;border:1px solid var(--line);background:#fff;font-size:12.5px;font-weight:600;color:var(--head);transition:border-color .2s,color .2s}
+  .abnb:hover{border-color:var(--accent);color:var(--accent)}
 
-  .prop{
-    display:flex;align-items:center;justify-content:space-between;gap:10px;
-    text-decoration:none;
-    background:var(--cream);
-    border:1.5px solid #E8DFCF;
-    border-radius:12px;
-    padding:14px 16px;
-    margin-top:10px;
-    transition:border-color .15s ease, transform .15s ease;
-  }
-  .prop-row{display:flex;gap:8px;margin-top:10px;align-items:stretch}
-  .prop-row:first-of-type{margin-top:0}
-  .prop-row .prop{flex:1;margin-top:0}
-  .bnb{
-    flex:none;display:flex;align-items:center;
-    text-decoration:none;
-    border:1.5px solid #E8DFCF;border-radius:12px;
-    padding:0 13px;
-    font-size:12px;font-weight:700;color:#B0453A;
-    background:var(--cream);
-    transition:border-color .15s ease;
-  }
-  .bnb:hover{border-color:#B0453A}
-  .prop:hover{border-color:var(--gold);transform:translateY(-1px)}
-  .prop .name{font-weight:700;font-size:15.5px;color:var(--navy)}
-  .prop .sub{font-size:12.5px;color:#75808F;margin-top:2px;font-weight:500}
-  .prop .go{flex:none;color:var(--gold);font-weight:800;font-size:18px}
-
-  /* ---------- airbnb / footer ---------- */
-  .also{margin-top:26px;text-align:center}
-  .also p{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#8FA0BC;font-weight:700;margin-bottom:10px}
-  .plat-row{display:flex;gap:10px}
-  .alt{
-    flex:1;display:block;text-align:center;text-decoration:none;
-    color:var(--cream);
-    border:1.5px solid rgba(255,255,255,.35);
-    border-radius:14px;
-    padding:14px;
-    font-weight:700;font-size:15px;
-    background:none;font-family:inherit;cursor:pointer;
-    transition:background .15s ease;
-  }
-  .alt:hover{background:rgba(255,255,255,.08)}
-  .alt .chev{display:inline-block;transition:transform .15s ease;margin-left:4px;font-size:12px}
+  /* other platforms */
+  .also{margin-top:40px;text-align:center}
+  .row{display:flex;gap:10px;margin-top:12px}
+  .alt{flex:1;min-height:48px;display:flex;align-items:center;justify-content:center;gap:6px;border:1.5px solid var(--accent);border-radius:999px;background:transparent;color:var(--accent);font:600 15px Poppins,sans-serif;cursor:pointer;transition:background .2s,color .2s}
+  .alt:hover{background:var(--accent);color:#fff}
+  .alt .chev{display:inline-block;transition:transform .2s;font-size:11px}
   .alt[aria-expanded="true"] .chev{transform:rotate(180deg)}
-  #vrbo-panel{
-    display:none;
-    background:var(--paper);
-    border-radius:14px;
-    margin-top:10px;
-    padding:12px;
-    text-align:left;
-  }
+  #vrbo-panel{display:none;background:#fff;border:1px solid var(--line);border-radius:16px;margin-top:10px;padding:8px;text-align:left;box-shadow:0 6px 22px rgba(0,0,0,.05)}
   #vrbo-panel.open{display:block}
-  #vrbo-panel a{
-    display:flex;justify-content:space-between;align-items:center;
-    text-decoration:none;
-    padding:11px 12px;border-radius:10px;
-    font-weight:700;font-size:14.5px;color:var(--navy);
-  }
-  #vrbo-panel a:hover{background:var(--cream)}
-  #vrbo-panel a span{color:var(--gold);font-weight:800}
-  footer{
-    text-align:center;margin-top:34px;color:#8FA0BC;font-size:12.5px;line-height:1.7;
-  }
-  footer a{color:var(--gold-soft);text-decoration:none;font-weight:600}
+  #vrbo-panel a{display:flex;justify-content:space-between;align-items:center;padding:11px 12px;border-radius:10px;font-weight:500;font-size:15px;color:var(--head)}
+  #vrbo-panel a+a{border-top:1px solid #f0f0f0}
+  #vrbo-panel a:hover{background:var(--paper)}
+  #vrbo-panel a span{color:var(--accent);font-size:20px;line-height:1}
 
-  a:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:14px}
-  @media (prefers-reduced-motion: reduce){
-    *{transition:none !important}
-  }
+  /* footer */
+  footer{background:var(--dark);color:#cfcfcf;text-align:center;padding:36px 18px 40px;font-size:14px;line-height:1.8}
+  footer .logo{width:170px;margin-bottom:12px}
+  footer a{color:#fff}
+  footer a:hover{text-decoration:underline}
+  footer .copy{margin-top:14px;font-size:12px;color:#9a9a9a}
+
+  :focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+  @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
 <body>
-<div class="sky"><div class="col">
-
+<main>
   <header>
-    <!-- peaks + sun + wave brand mark -->
-    <svg class="mark" viewBox="0 0 96 96" aria-hidden="true">
-      <circle cx="48" cy="48" r="46" fill="#FAF5EC"></circle>
-      <circle cx="63" cy="33" r="10" fill="#E9A23B"></circle>
-      <path d="M10 62 L34 30 L48 49 L58 36 L86 62 Z" fill="#13294B"></path>
-      <path d="M12 72 q9 -7 18 0 q9 7 18 0 q9 -7 18 0 q9 7 18 0" fill="none" stroke="#2E7E8C" stroke-width="4.5" stroke-linecap="round"></path>
-    </svg>
-    <h1>High<span class="five">Five</span> Retreats</h1>
-    <p class="tagline">Plan your next escape - Smoky Mountain cabins &amp; 30A beach living. Book direct and save.</p>
-
+    <img class="logo" src="img/logo.png" alt="HighFive Retreats" width="640" height="182">
+    <h1>Plan your next escape</h1>
+    <p class="tag">Smoky Mountain cabins &amp; 30A beach living. Book direct and save.</p>
+    <div class="trust"><span><span class="star">★</span> 5.0 from 680+ reviews</span><span>Airbnb Superhost</span></div>
     <nav class="socials" aria-label="Social media">
-      <!-- TODO: verify social URLs -->
-      <a href="https://www.instagram.com/highfiveretreats/" aria-label="Instagram">
-        <svg viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.9.1 1.2.1 1.8.2 2.2.4.6.2 1 .5 1.4.9.4.4.7.8.9 1.4.2.4.4 1 .4 2.2.1 1.3.1 1.7.1 4.9s0 3.6-.1 4.9c-.1 1.2-.2 1.8-.4 2.2-.2.6-.5 1-.9 1.4-.4.4-.8.7-1.4.9-.4.2-1 .4-2.2.4-1.3.1-1.7.1-4.9.1s-3.6 0-4.9-.1c-1.2-.1-1.8-.2-2.2-.4-.6-.2-1-.5-1.4-.9-.4-.4-.7-.8-.9-1.4-.2-.4-.4-1-.4-2.2C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.9c.1-1.2.2-1.8.4-2.2.2-.6.5-1 .9-1.4.4-.4.8-.7 1.4-.9.4-.2 1-.4 2.2-.4C8.4 2.2 8.8 2.2 12 2.2m0 1.8c-3.1 0-3.5 0-4.8.1-1.1.1-1.5.2-1.8.3-.5.2-.8.4-1.1.7-.3.3-.5.6-.7 1.1-.1.3-.3.8-.3 1.8-.1 1.3-.1 1.6-.1 4.8s0 3.5.1 4.8c.1 1.1.2 1.5.3 1.8.2.5.4.8.7 1.1.3.3.6.5 1.1.7.3.1.8.3 1.8.3 1.3.1 1.6.1 4.8.1s3.5 0 4.8-.1c1.1-.1 1.5-.2 1.8-.3.5-.2.8-.4 1.1-.7.3-.3.5-.6.7-1.1.1-.3.3-.8.3-1.8.1-1.3.1-1.6.1-4.8s0-3.5-.1-4.8c-.1-1.1-.2-1.5-.3-1.8-.2-.5-.4-.8-.7-1.1-.3-.3-.6-.5-1.1-.7-.3-.1-.8-.3-1.8-.3-1.3-.1-1.7-.1-4.8-.1zm0 3.1a4.9 4.9 0 1 1 0 9.8 4.9 4.9 0 0 1 0-9.8zm0 8.1a3.2 3.2 0 1 0 0-6.4 3.2 3.2 0 0 0 0 6.4zm6.2-8.3a1.1 1.1 0 1 1-2.3 0 1.1 1.1 0 0 1 2.3 0z"></path></svg>
-      </a>
-      <a href="https://www.facebook.com/HighFiveRetreats" aria-label="Facebook">
-        <svg viewBox="0 0 24 24"><path d="M22 12a10 10 0 1 0-11.6 9.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.5h-1.3c-1.2 0-1.6.8-1.6 1.6V12h2.8l-.4 2.9h-2.4v7A10 10 0 0 0 22 12z"></path></svg>
-      </a>
-      <a href="https://www.tiktok.com/@highfiveretreats" aria-label="TikTok">
-        <svg viewBox="0 0 24 24"><path d="M16.6 3c.4 2 1.7 3.4 3.9 3.6v2.8c-1.4.1-2.7-.3-3.9-1.1v6.3c0 4-2.7 6.4-6 6.4-2.9 0-5.4-2.1-5.4-5.2 0-3.4 3-5.6 6.2-5.1v2.9c-1.5-.5-3.3.3-3.3 2.1 0 1.4 1.1 2.3 2.4 2.3 1.6 0 2.7-1.1 2.7-3.3V3h3.4z"></path></svg>
-      </a>
-      <a href="https://www.youtube.com/@HighFiveRetreats" aria-label="YouTube">
-        <svg viewBox="0 0 24 24"><path d="M21.6 7.2c-.2-.9-.9-1.6-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4c-.9.2-1.6.9-1.8 1.8C2 8.8 2 12 2 12s0 3.2.4 4.8c.2.9.9 1.6 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4c.9-.2 1.6-.9 1.8-1.8.4-1.6.4-4.8.4-4.8s0-3.2-.4-4.8zM10 15.2V8.8L15.5 12 10 15.2z"></path></svg>
-      </a>
+      <a href="https://www.instagram.com/highfiveretreats/" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.9.1 1.2.1 1.8.2 2.2.4.6.2 1 .5 1.4.9.4.4.7.8.9 1.4.2.4.4 1 .4 2.2.1 1.3.1 1.7.1 4.9s0 3.6-.1 4.9c-.1 1.2-.2 1.8-.4 2.2-.2.6-.5 1-.9 1.4-.4.4-.8.7-1.4.9-.4.2-1 .4-2.2.4-1.3.1-1.7.1-4.9.1s-3.6 0-4.9-.1c-1.2-.1-1.8-.2-2.2-.4-.6-.2-1-.5-1.4-.9-.4-.4-.7-.8-.9-1.4-.2-.4-.4-1-.4-2.2C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.9c.1-1.2.2-1.8.4-2.2.2-.6.5-1 .9-1.4.4-.4.8-.7 1.4-.9.4-.2 1-.4 2.2-.4C8.4 2.2 8.8 2.2 12 2.2m0 1.8c-3.1 0-3.5 0-4.8.1-1.1.1-1.5.2-1.8.3-.5.2-.8.4-1.1.7-.3.3-.5.6-.7 1.1-.1.3-.3.8-.3 1.8-.1 1.3-.1 1.6-.1 4.8s0 3.5.1 4.8c.1 1.1.2 1.5.3 1.8.2.5.4.8.7 1.1.3.3.6.5 1.1.7.3.1.8.3 1.8.3 1.3.1 1.6.1 4.8.1s3.5 0 4.8-.1c1.1-.1 1.5-.2 1.8-.3.5-.2.8-.4 1.1-.7.3-.3.5-.6.7-1.1.1-.3.3-.8.3-1.8.1-1.3.1-1.6.1-4.8s0-3.5-.1-4.8c-.1-1.1-.2-1.5-.3-1.8-.2-.5-.4-.8-.7-1.1-.3-.3-.6-.5-1.1-.7-.3-.1-.8-.3-1.8-.3-1.3-.1-1.7-.1-4.8-.1zm0 3.1a4.9 4.9 0 1 1 0 9.8 4.9 4.9 0 0 1 0-9.8zm0 8.1a3.2 3.2 0 1 0 0-6.4 3.2 3.2 0 0 0 0 6.4zm6.2-8.3a1.1 1.1 0 1 1-2.3 0 1.1 1.1 0 0 1 2.3 0z"></path></svg></a>
+      <a href="https://www.facebook.com/HighFiveRetreats" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M22 12a10 10 0 1 0-11.6 9.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.5h-1.3c-1.2 0-1.6.8-1.6 1.6V12h2.8l-.4 2.9h-2.4v7A10 10 0 0 0 22 12z"></path></svg></a>
+      <a href="https://www.tiktok.com/@highfiveretreats" aria-label="TikTok"><svg viewBox="0 0 24 24"><path d="M16.6 3c.4 2 1.7 3.4 3.9 3.6v2.8c-1.4.1-2.7-.3-3.9-1.1v6.3c0 4-2.7 6.4-6 6.4-2.9 0-5.4-2.1-5.4-5.2 0-3.4 3-5.6 6.2-5.1v2.9c-1.5-.5-3.3.3-3.3 2.1 0 1.4 1.1 2.3 2.4 2.3 1.6 0 2.7-1.1 2.7-3.3V3h3.4z"></path></svg></a>
+      <a href="https://www.youtube.com/@HighFiveRetreats" aria-label="YouTube"><svg viewBox="0 0 24 24"><path d="M21.6 7.2c-.2-.9-.9-1.6-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4c-.9.2-1.6.9-1.8 1.8C2 8.8 2 12 2 12s0 3.2.4 4.8c.2.9.9 1.6 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4c.9-.2 1.6-.9 1.8-1.8.4-1.6.4-4.8.4-4.8s0-3.2-.4-4.8zM10 15.2V8.8L15.5 12 10 15.2z"></path></svg></a>
+      <a href="https://www.pinterest.com/HighFiveRetreats" aria-label="Pinterest"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-3.6 19.3c-.1-.8-.2-2 0-2.9l1.2-5s-.3-.6-.3-1.5c0-1.4.8-2.5 1.8-2.5.9 0 1.3.7 1.3 1.4 0 .9-.6 2.2-.9 3.4-.2 1 .5 1.9 1.5 1.9 1.8 0 3.2-1.9 3.2-4.7 0-2.4-1.8-4.1-4.3-4.1-2.9 0-4.7 2.2-4.7 4.5 0 .9.3 1.8.8 2.3.1.1.1.2.1.3l-.3 1.2c0 .2-.2.2-.4.1-1.3-.6-2.1-2.5-2.1-4.1 0-3.3 2.4-6.4 7-6.4 3.7 0 6.5 2.6 6.5 6.1 0 3.7-2.3 6.6-5.5 6.6-1.1 0-2.1-.6-2.4-1.2l-.7 2.5c-.2.9-.9 2.1-1.3 2.8A10 10 0 1 0 12 2z"/></svg></a>
     </nav>
   </header>
 
-  <a class="cta" href="https://www.highfiveretreats.com/?utm_source=bio&amp;utm_medium=social&amp;utm_campaign=links_page">
-    Book Direct for the Best Rate
-    <small>No platform fees • Lowest price guaranteed</small>
-  </a>
+  <a class="cta" href="https://www.highfiveretreats.com/?utm_source=bio&amp;utm_medium=social&amp;utm_campaign=links_page">Book Direct for the Best Rate<small>No platform fees • Lowest price guaranteed</small></a>
 
-  <!-- ======== SMOKY MOUNTAINS ======== -->
-  <section class="card">
-    <svg class="divider" viewBox="0 0 460 46" preserveAspectRatio="none" aria-hidden="true">
-      <rect width="460" height="46" fill="#13294B"></rect>
-      <path d="M0 46 L70 16 L120 34 L180 8 L240 32 L300 12 L360 30 L420 14 L460 30 L460 46 Z" fill="#FFFDF8"></path>
-      <circle cx="398" cy="12" r="7" fill="#E9A23B"></circle>
-    </svg>
-    <div class="sec-label"><h2>Smoky Mountains</h2><span>Gatlinburg, TN</span></div>
-
-    <div class="prop-row"><a class="prop" href="https://www.highfiveretreats.com/signature-stay-orp5b6b487x?utm_source=bio&amp;utm_medium=social&amp;utm_campaign=links_page">
-      <div><div class="name">Signature Stay</div><div class="sub">Gatlinburg</div></div>
-      <div class="go">→</div>
-    </a>
-    <a class="bnb" href="https://airbnb.com/h/signaturestay">Airbnb</a></div>
-    <div class="prop-row"><a class="prop" href="https://www.highfiveretreats.com/highpoint-retreat-orp5b6468bx?utm_source=bio&amp;utm_medium=social&amp;utm_campaign=links_page">
-      <div><div class="name">HighPoint Retreat</div><div class="sub">Gatlinburg</div></div>
-      <div class="go">→</div>
-    </a>
-    <a class="bnb" href="https://airbnb.com/h/highpointretreat">Airbnb</a></div>
-    <div class="prop-row"><a class="prop" href="https://www.highfiveretreats.com/cliffhanger-cabin-orp5b5ab33x?utm_source=bio&amp;utm_medium=social&amp;utm_campaign=links_page">
-      <div><div class="name">CliffHanger Cabin</div><div class="sub">Chalet Village - Gatlinburg</div></div>
-      <div class="go">→</div>
-    </a>
-    <a class="bnb" href="https://airbnb.com/h/cliffhangercabin">Airbnb</a></div>
-    <div class="prop-row"><a class="prop" href="https://www.highfiveretreats.com/knock-on-wood-cabin-orp5b60034x?utm_source=bio&amp;utm_medium=social&amp;utm_campaign=links_page">
-      <div><div class="name">Knock on Wood</div><div class="sub">Chalet Village - Gatlinburg</div></div>
-      <div class="go">→</div>
-    </a>
-    <a class="bnb" href="https://airbnb.com/h/knockonwoodcabin">Airbnb</a></div>
-    <div class="prop-row"><a class="prop" href="https://www.highfiveretreats.com/cloudline-retreat-orp5b7722cx?utm_source=bio&amp;utm_medium=social&amp;utm_campaign=links_page">
-      <div><div class="name">CloudLine Retreat</div><div class="sub">Chalet Village - Gatlinburg</div></div>
-      <div class="go">→</div>
-    </a>
-    <a class="bnb" href="https://airbnb.com/h/cloudlineretreat">Airbnb</a></div>
+  <section>
+    <p class="eyebrow">Gatlinburg, TN</p>
+    <h2>Smoky Mountains</h2>
+    <div class="home">
+      <a class="home-main" href="https://www.highfiveretreats.com/signature-stay-orp5b6b487x?utm_source=bio&amp;utm_medium=social&amp;utm_campaign=links_page">
+        <img src="https://uc.orez.io/i/e86ddc711a0349679d4f8cff879dee9d-Large" alt="Signature Stay" width="72" height="72" loading="lazy">
+        <div class="txt"><span class="badge">Top 5% on Airbnb</span><b>Signature Stay</b><span class="sub">3 bedrooms · sleeps 8</span></div>
+        <span class="go" aria-hidden="true">›</span>
+      </a>
+      <a class="abnb" href="https://airbnb.com/h/signaturestay" aria-label="Signature Stay on Airbnb">Airbnb</a>
+    </div>
+    <div class="home">
+      <a class="home-main" href="https://www.highfiveretreats.com/highpoint-retreat-orp5b6468bx?utm_source=bio&amp;utm_medium=social&amp;utm_campaign=links_page">
+        <img src="https://uc.orez.io/i/b8187f8a98e04cefb1763a3f63ca05f6-Large" alt="HighPoint Retreat" width="72" height="72" loading="lazy">
+        <div class="txt"><span class="badge">Top 5% on Airbnb</span><b>HighPoint Retreat</b><span class="sub">3 bedrooms · sleeps 12</span></div>
+        <span class="go" aria-hidden="true">›</span>
+      </a>
+      <a class="abnb" href="https://airbnb.com/h/highpointretreat" aria-label="HighPoint Retreat on Airbnb">Airbnb</a>
+    </div>
+    <div class="home">
+      <a class="home-main" href="https://www.highfiveretreats.com/cliffhanger-cabin-orp5b5ab33x?utm_source=bio&amp;utm_medium=social&amp;utm_campaign=links_page">
+        <img src="https://uc.orez.io/i/58cd82ac4e6d4d069502e4739c1a4315-Large" alt="CliffHanger Cabin" width="72" height="72" loading="lazy">
+        <div class="txt"><span class="badge">Top 5% on Airbnb</span><b>CliffHanger Cabin</b><span class="sub">3 bedrooms · sleeps 8</span></div>
+        <span class="go" aria-hidden="true">›</span>
+      </a>
+      <a class="abnb" href="https://airbnb.com/h/cliffhangercabin" aria-label="CliffHanger Cabin on Airbnb">Airbnb</a>
+    </div>
+    <div class="home">
+      <a class="home-main" href="https://www.highfiveretreats.com/knock-on-wood-cabin-orp5b60034x?utm_source=bio&amp;utm_medium=social&amp;utm_campaign=links_page">
+        <img src="https://uc.orez.io/i/01fe8e16419b48c6840da68c043926c5-Large" alt="Knock on Wood" width="72" height="72" loading="lazy">
+        <div class="txt"><span class="badge">Top 1% on Airbnb</span><b>Knock on Wood</b><span class="sub">3 bedrooms · sleeps 8</span></div>
+        <span class="go" aria-hidden="true">›</span>
+      </a>
+      <a class="abnb" href="https://airbnb.com/h/knockonwoodcabin" aria-label="Knock on Wood on Airbnb">Airbnb</a>
+    </div>
+    <div class="home">
+      <a class="home-main" href="https://www.highfiveretreats.com/cloudline-retreat-orp5b7722cx?utm_source=bio&amp;utm_medium=social&amp;utm_campaign=links_page">
+        <img src="https://uc.orez.io/i/e7ef090348d34474841e726508f15a40-Large" alt="CloudLine Retreat" width="72" height="72" loading="lazy">
+        <div class="txt"><span class="badge new">New</span><b>CloudLine Retreat</b><span class="sub">3 bedrooms · sleeps 11</span></div>
+        <span class="go" aria-hidden="true">›</span>
+      </a>
+      <a class="abnb" href="https://airbnb.com/h/cloudlineretreat" aria-label="CloudLine Retreat on Airbnb">Airbnb</a>
+    </div>
   </section>
 
-  <!-- ======== 30A ======== -->
-  <section class="card">
-    <svg class="divider" viewBox="0 0 460 46" preserveAspectRatio="none" aria-hidden="true">
-      <rect width="460" height="46" fill="#2E7E8C"></rect>
-      <path d="M0 46 L0 30 Q28 20 57 30 T115 30 T172 30 T230 30 T287 30 T345 30 T402 30 T460 30 L460 46 Z" fill="#FFFDF8"></path>
-      <circle cx="62" cy="13" r="7" fill="#E9A23B"></circle>
-    </svg>
-    <div class="sec-label"><h2>30A · Florida</h2><span>Blue Mountain Beach</span></div>
-
-    <div class="prop-row"><a class="prop" href="https://www.highfiveretreats.com/the-snapper-orp5b70b40x?utm_source=bio&amp;utm_medium=social&amp;utm_campaign=links_page">
-      <div><div class="name">The Snapper</div><div class="sub">Santa Rosa Beach - 30A</div></div>
-      <div class="go">→</div>
-    </a>
-    <a class="bnb" href="https://airbnb.com/h/thesnapper">Airbnb</a></div>
+  <section>
+    <p class="eyebrow">Blue Mountain Beach, FL</p>
+    <h2>Along 30A</h2>
+    <div class="home">
+      <a class="home-main" href="https://www.highfiveretreats.com/the-snapper-orp5b70b40x?utm_source=bio&amp;utm_medium=social&amp;utm_campaign=links_page">
+        <img src="https://uc.orez.io/i/464dea16b3964569b8f3cc6e2f08d2d4-Large" alt="The Snapper" width="72" height="72" loading="lazy">
+        <div class="txt"><span class="badge">Top 5% on Airbnb</span><b>The Snapper</b><span class="sub">4 bedrooms · sleeps 10</span></div>
+        <span class="go" aria-hidden="true">›</span>
+      </a>
+      <a class="abnb" href="https://airbnb.com/h/thesnapper" aria-label="The Snapper on Airbnb">Airbnb</a>
+    </div>
   </section>
 
   <div class="also">
-    <p>Also find us on</p>
-    <div class="plat-row">
+    <p class="eyebrow">Also find us on</p>
+    <div class="row">
       <a class="alt" href="https://www.airbnb.com/users/show/248516195">Airbnb</a>
-      <button class="alt" id="vrbo-btn" aria-expanded="false" aria-controls="vrbo-panel">VRBO<span class="chev">▾</span></button>
+      <button class="alt" id="vrbo-btn" aria-expanded="false" aria-controls="vrbo-panel">Vrbo<span class="chev">▾</span></button>
     </div>
     <div id="vrbo-panel">
-      <a href="https://www.vrbo.com/4316592?dateless=true">Signature Stay<span>→</span></a>
-      <a href="https://www.vrbo.com/3782206?dateless=true">HighPoint Retreat<span>→</span></a>
-      <a href="https://www.vrbo.com/2941181?dateless=true">CliffHanger Cabin<span>→</span></a>
-      <a href="https://www.vrbo.com/3464645?dateless=true">Knock on Wood<span>→</span></a>
-      <a href="https://www.vrbo.com/5346914?dateless=true">CloudLine Retreat<span>→</span></a>
-      <a href="https://www.vrbo.com/4729018?dateless=true">The Snapper<span>→</span></a>
+      <a href="https://www.vrbo.com/4316592?dateless=true">Signature Stay<span>›</span></a>
+      <a href="https://www.vrbo.com/3782206?dateless=true">HighPoint Retreat<span>›</span></a>
+      <a href="https://www.vrbo.com/2941181?dateless=true">CliffHanger Cabin<span>›</span></a>
+      <a href="https://www.vrbo.com/3464645?dateless=true">Knock on Wood<span>›</span></a>
+      <a href="https://www.vrbo.com/5346914?dateless=true">CloudLine Retreat<span>›</span></a>
+      <a href="https://www.vrbo.com/4729018?dateless=true">The Snapper<span>›</span></a>
     </div>
   </div>
+</main>
 
-  <footer>
-    HighFive Retreats · Superhost · 500+ five-star reviews<br>
-    <a href="https://www.highfiveretreats.com/">highfiveretreats.com</a>
-  </footer>
+<footer>
+  <img class="logo" src="img/logo-light.png" alt="HighFive Retreats" width="640" height="182">
+  <div><a href="mailto:host@HighFiveRetreats.com">host@HighFiveRetreats.com</a><br><a href="tel:+18654124088">(865) 412-4088</a><br><a href="https://www.highfiveretreats.com/">highfiveretreats.com</a></div>
+  <p class="copy">© 2026 HighFive Retreats</p>
+</footer>
 
-</div></div>
 <script>
   var btn=document.getElementById('vrbo-btn'),panel=document.getElementById('vrbo-panel');
   btn.addEventListener('click',function(){
@@ -298,6 +191,5 @@
     btn.setAttribute('aria-expanded',open?'true':'false');
   });
 </script>
-
-
-</body></html>
+</body>
+</html>
