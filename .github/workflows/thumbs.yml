@@ -1,0 +1,33 @@
+name: Make home thumbnails
+on:
+  push:
+    branches: [new-design]
+    paths: [".github/workflows/thumbs.yml"]
+permissions:
+  contents: write
+jobs:
+  thumbs:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download and resize cover photo
+        run: |
+          mkdir -p img/homes /tmp/hfr
+          curl -fsSL "https://uc.orez.io/i/e82a152e09b04cfe8d11525e3cce8655-Large" -o /tmp/hfr/cloudline-retreat.jpg
+          pip install -q pillow
+          python3 - <<'PY'
+          import glob, os
+          from PIL import Image, ImageOps
+          for f in glob.glob('/tmp/hfr/*.jpg'):
+              im = ImageOps.fit(Image.open(f).convert('RGB'), (180, 180), Image.LANCZOS)
+              im.save('img/homes/' + os.path.basename(f), quality=80, optimize=True, progressive=True)
+          PY
+          ls -la img/homes
+      - name: Commit
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git rm -q .github/workflows/thumbs.yml
+          git add img/homes
+          git commit -m "Update CloudLine thumbnail to new OwnerRez cover photo" || echo "nothing to commit"
+          git push
